@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-2E8B57?style=for-the-badge&logo=android&logoColor=white" />
+  <!-- <img src="https://img.shields.io/badge/Android-2E8B57?style=for-the-badge&logo=android&logoColor=white" /> -->
   <img src="https://img.shields.io/badge/Web-%232C2D72?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/iOS-%23232F3E?style=for-the-badge&logo=ios&logoColor=white" />
   <img src="https://img.shields.io/badge/Flutter-3.50+-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
